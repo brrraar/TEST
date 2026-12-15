@@ -67,8 +67,43 @@ Link Drive Dataset: https://drive.google.com/drive/folders/1LhRJtECOqQUg1cuJSmK-
 ## Teknologi yang Digunakan
 
 ### 1. Fullstack
+
+| Teknologi | Kegunaan |
+|---|---|
+| React.js | Membangun antarmuka aplikasi web. |
+| Vite | Menjalankan development server dan proses build frontend. |
+| Tailwind CSS | Mengatur styling dan tata letak antarmuka. |
+| Node.js | Menjalankan lingkungan backend JavaScript. |
+| Express.js | Membangun REST API untuk komunikasi frontend dan backend. |
+| MySQL | Menyimpan data pengguna, bahan baku, dan riwayat pergerakan stok. |
+| Axios | Menghubungkan frontend dengan backend melalui HTTP request. |
+| Git & GitHub | Mengelola versi kode dan kolaborasi pengembangan. |
+
 ### 2. Generative AI
+
+| Teknologi | Kegunaan |
+|---|---|
+| Python | Bahasa pemrograman untuk pengembangan layanan AI. |
+| FastAPI | Menyediakan REST API untuk layanan AI. |
+| SARIMA | Menghasilkan prediksi penjualan berdasarkan data historis. |
+| Retrieval-Augmented Generation (RAG) | Mengambil informasi dari sumber data sebagai konteks jawaban chatbot. |
+| Embedding Model | Mengubah teks menjadi representasi vektor untuk pencarian informasi. |
+| Vector Database | Menyimpan embedding dan mendukung pencarian informasi berdasarkan kemiripan. |
+| Large Language Model (LLM) | Menghasilkan jawaban chatbot berdasarkan konteks yang diperoleh. |
+
 ### 3. Data Science
+
+| Teknologi | Kegunaan |
+|---|---|
+| Python | Bahasa pemrograman untuk pengolahan dan analisis data. |
+| Pandas | Membersihkan, mengolah, dan memanipulasi dataset. |
+| NumPy | Mendukung operasi numerik dan perhitungan data. |
+| Matplotlib | Membuat visualisasi data. |
+| Seaborn | Membuat visualisasi untuk analisis eksploratif. |
+| Scikit-learn | Membangun dan mengevaluasi model Random Forest Regressor. |
+| Streamlit | Membangun dashboard interaktif untuk menampilkan hasil analisis dan forecasting. |
+| Joblib | Menyimpan dan memuat model Machine Learning. |
+| Google Colab | Menjalankan notebook untuk pengolahan data, analisis, dan pengembangan model. |
 
 ## Model Machine Learning
 
