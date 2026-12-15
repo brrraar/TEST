@@ -65,45 +65,50 @@ Link Drive Dataset: https://drive.google.com/drive/folders/1LhRJtECOqQUg1cuJSmK-
 - **Analisis dan Rekomendasi Kebutuhan Stok:** Menghasilkan informasi dan rekomendasi kebutuhan bahan baku berdasarkan hasil analisis data penjualan.
 
 ## Teknologi yang Digunakan
-
 ### 1. Fullstack
 
-| Teknologi | Kegunaan |
-|---|---|
-| React.js | Membangun antarmuka aplikasi web. |
-| Vite | Menjalankan development server dan proses build frontend. |
-| Tailwind CSS | Mengatur styling dan tata letak antarmuka. |
-| Node.js | Menjalankan lingkungan backend JavaScript. |
-| Express.js | Membangun REST API untuk komunikasi frontend dan backend. |
-| MySQL | Menyimpan data pengguna, bahan baku, dan riwayat pergerakan stok. |
-| Axios | Menghubungkan frontend dengan backend melalui HTTP request. |
-| Git & GitHub | Mengelola versi kode dan kolaborasi pengembangan. |
+- **Frontend**
+  - React.js – Membangun antarmuka aplikasi web.
+  - Vite – Menjalankan development server dan proses build.
+  - Tailwind CSS – Mengatur styling dan tata letak antarmuka.
+
+- **Backend**
+  - Node.js – Menjalankan lingkungan backend JavaScript.
+  - Express.js – Membangun REST API.
+  - Axios – Menghubungkan frontend dengan backend melalui HTTP request.
+  - MySQL – Menyimpan data aplikasi.
+
+- **Version Control**
+  - Git & GitHub – Mengelola versi kode dan kolaborasi pengembangan.
 
 ### 2. Generative AI
 
-| Teknologi | Kegunaan |
-|---|---|
-| Python | Mengembangkan layanan dan model AI. |
-| FastAPI | Menyediakan REST API untuk layanan AI. |
-| SARIMA | Memprediksi penjualan berdasarkan data historis. |
-| RAG | Mengambil informasi sebagai konteks jawaban chatbot. |
-| Embedding Model | Mengubah teks menjadi representasi vektor. |
-| Vector Database | Menyimpan embedding untuk pencarian informasi. |
-| LLM | Menghasilkan jawaban chatbot berdasarkan konteks. |
+- **Programming & Framework**
+  - Python – Bahasa pemrograman untuk pengembangan layanan AI.
+  - FastAPI – Menyediakan REST API untuk layanan AI.
+
+- **AI & Machine Learning**
+  - SARIMA – Memprediksi penjualan berdasarkan data historis.
+  - Embedding Model – Mengubah teks menjadi representasi vektor.
+  - Vector Database – Menyimpan embedding untuk pencarian informasi.
+  - Large Language Model (LLM) – Menghasilkan jawaban chatbot.
+  - Retrieval-Augmented Generation (RAG) – Mengambil informasi sebagai konteks jawaban chatbot.
 
 ### 3. Data Science
 
-| Teknologi | Kegunaan |
-|---|---|
-| Python | Mengolah dan menganalisis data. |
-| Pandas | Membersihkan dan memanipulasi dataset. |
-| NumPy | Mendukung operasi numerik dan perhitungan data. |
-| Matplotlib | Membuat visualisasi data. |
-| Seaborn | Membuat visualisasi untuk analisis eksploratif. |
-| Scikit-learn | Membangun dan mengevaluasi model Random Forest. |
-| Streamlit | Membangun dashboard interaktif. |
-| Joblib | Menyimpan dan memuat model Machine Learning. |
-| Google Colab | Menjalankan notebook pengolahan data dan pengembangan model. |
+- **Data Processing & Visualization**
+  - Python – Bahasa pemrograman untuk pengolahan dan analisis data.
+  - Pandas – Membersihkan dan memanipulasi dataset.
+  - NumPy – Mendukung operasi numerik.
+  - Matplotlib & Seaborn – Membuat visualisasi data.
+
+- **Machine Learning**
+  - Scikit-learn – Membangun dan mengevaluasi model Random Forest Regressor.
+  - Joblib – Menyimpan dan memuat model Machine Learning.
+
+- **Dashboard & Development**
+  - Streamlit – Membangun dashboard interaktif.
+  - Google Colab – Menjalankan notebook pengolahan data dan pengembangan model.
 
 ## Model Machine Learning
 
