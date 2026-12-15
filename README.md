@@ -83,27 +83,27 @@ Link Drive Dataset: https://drive.google.com/drive/folders/1LhRJtECOqQUg1cuJSmK-
 
 | Teknologi | Kegunaan |
 |---|---|
-| Python | Bahasa pemrograman untuk pengembangan layanan AI. |
+| Python | Mengembangkan layanan dan model AI. |
 | FastAPI | Menyediakan REST API untuk layanan AI. |
-| SARIMA | Menghasilkan prediksi penjualan berdasarkan data historis. |
-| Retrieval-Augmented Generation (RAG) | Mengambil informasi dari sumber data sebagai konteks jawaban chatbot. |
-| Embedding Model | Mengubah teks menjadi representasi vektor untuk pencarian informasi. |
-| Vector Database | Menyimpan embedding dan mendukung pencarian informasi berdasarkan kemiripan. |
-| Large Language Model (LLM) | Menghasilkan jawaban chatbot berdasarkan konteks yang diperoleh. |
+| SARIMA | Memprediksi penjualan berdasarkan data historis. |
+| RAG | Mengambil informasi sebagai konteks jawaban chatbot. |
+| Embedding Model | Mengubah teks menjadi representasi vektor. |
+| Vector Database | Menyimpan embedding untuk pencarian informasi. |
+| LLM | Menghasilkan jawaban chatbot berdasarkan konteks. |
 
 ### 3. Data Science
 
 | Teknologi | Kegunaan |
 |---|---|
-| Python | Bahasa pemrograman untuk pengolahan dan analisis data. |
-| Pandas | Membersihkan, mengolah, dan memanipulasi dataset. |
+| Python | Mengolah dan menganalisis data. |
+| Pandas | Membersihkan dan memanipulasi dataset. |
 | NumPy | Mendukung operasi numerik dan perhitungan data. |
 | Matplotlib | Membuat visualisasi data. |
 | Seaborn | Membuat visualisasi untuk analisis eksploratif. |
-| Scikit-learn | Membangun dan mengevaluasi model Random Forest Regressor. |
-| Streamlit | Membangun dashboard interaktif untuk menampilkan hasil analisis dan forecasting. |
+| Scikit-learn | Membangun dan mengevaluasi model Random Forest. |
+| Streamlit | Membangun dashboard interaktif. |
 | Joblib | Menyimpan dan memuat model Machine Learning. |
-| Google Colab | Menjalankan notebook untuk pengolahan data, analisis, dan pengembangan model. |
+| Google Colab | Menjalankan notebook pengolahan data dan pengembangan model. |
 
 ## Model Machine Learning
 
