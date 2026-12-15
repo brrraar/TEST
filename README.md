@@ -88,7 +88,7 @@ Link Drive Dataset: https://drive.google.com/drive/folders/1LhRJtECOqQUg1cuJSmK-
 | Data Science | Data Visualization | Matplotlib & Seaborn | Membuat visualisasi untuk analisis eksploratif. |
 | Data Science | Exploratory Data Analysis | Pandas | Mengeksplorasi karakteristik dan pola dalam dataset. |
 | Data Science | Feature Engineering | Pandas & NumPy | Membuat dan mentransformasikan fitur untuk kebutuhan model. |
-| Data Science | Machine Learning | Scikit-learn | Membangun dan mengevaluasi model Random Forest Regressor. |
+| Data Science | Forecasting | Scikit-learn | Membangun dan mengevaluasi model Random Forest Regressor. |
 | Data Science | Model Serialization | Joblib | Menyimpan dan memuat model Machine Learning. |
 | Data Science | Dashboard | React.js, Express.js, dan Axios | Menampilkan visualisasi, indikator bisnis, dan hasil forecasting melalui aplikasi web. |
 | Data Science | Development Environment | Google Colab | Menjalankan notebook pengolahan data, analisis, dan pengembangan model. |
