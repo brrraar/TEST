@@ -65,29 +65,6 @@ Link Drive Dataset: https://drive.google.com/drive/folders/1LhRJtECOqQUg1cuJSmK-
 - **Analisis dan Rekomendasi Kebutuhan Stok:** Menghasilkan informasi dan rekomendasi kebutuhan bahan baku berdasarkan hasil analisis data penjualan.
 - 
 ## Technology yang Digunakan
-### 1. Fullstack
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="20%">Komponen</th>
-      <th width="25%">Teknologi</th>
-      <th width="55%">Kegunaan</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>Frontend</td><td>React.js</td><td>Membangun antarmuka aplikasi web.</td></tr>
-    <tr><td>Frontend</td><td>Vite</td><td>Menjalankan development server dan proses build.</td></tr>
-    <tr><td>Frontend</td><td>Tailwind CSS</td><td>Mengatur styling dan tata letak antarmuka.</td></tr>
-    <tr><td>Backend</td><td>Node.js</td><td>Menjalankan lingkungan backend JavaScript.</td></tr>
-    <tr><td>Backend</td><td>Express.js</td><td>Membangun REST API untuk komunikasi frontend dan backend.</td></tr>
-    <tr><td>Backend</td><td>Axios</td><td>Menghubungkan frontend dengan backend melalui HTTP request.</td></tr>
-    <tr><td>Database</td><td>MySQL</td><td>Menyimpan data pengguna, bahan baku, dan riwayat pergerakan stok.</td></tr>
-    <tr><td>Version Control</td><td>Git & GitHub</td><td>Mengelola versi kode dan kolaborasi pengembangan.</td></tr>
-  </tbody>
-</table>
-
-### 2. Generative AI
 | Tim | Komponen | Teknologi | Kegunaan |
 |---|---|---|---|
 | Fullstack | Frontend | React.js | Membangun antarmuka aplikasi web. |
