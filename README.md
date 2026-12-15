@@ -88,49 +88,33 @@ Link Drive Dataset: https://drive.google.com/drive/folders/1LhRJtECOqQUg1cuJSmK-
 </table>
 
 ### 2. Generative AI
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="20%">Komponen</th>
-      <th width="25%">Teknologi</th>
-      <th width="55%">Kegunaan</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>Programming</td><td>Python</td><td>Mengembangkan layanan dan model AI.</td></tr>
-    <tr><td>Framework</td><td>FastAPI</td><td>Menyediakan REST API untuk layanan AI.</td></tr>
-    <tr><td>Forecasting</td><td>SARIMA</td><td>Memprediksi penjualan berdasarkan data historis.</td></tr>
-    <tr><td>Embedding</td><td>Embedding Model</td><td>Mengubah teks menjadi representasi vektor.</td></tr>
-    <tr><td>Vector Storage</td><td>Vector Database</td><td>Menyimpan embedding untuk pencarian informasi.</td></tr>
-    <tr><td>Language Model</td><td>Large Language Model (LLM)</td><td>Menghasilkan jawaban chatbot berdasarkan konteks.</td></tr>
-    <tr><td>Architecture</td><td>Retrieval-Augmented Generation (RAG)</td><td>Mengambil informasi sebagai konteks jawaban chatbot.</td></tr>
-  </tbody>
-</table>
-
-### 3. Data Science
-
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="20%">Komponen</th>
-      <th width="25%">Teknologi</th>
-      <th width="55%">Kegunaan</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>Programming</td><td>Python</td><td>Bahasa pemrograman untuk pengolahan dan analisis data.</td></tr>
-    <tr><td>Data Wrangling</td><td>Pandas</td><td>Membersihkan, mengolah, dan memanipulasi dataset.</td></tr>
-    <tr><td>Data Processing</td><td>NumPy</td><td>Mendukung operasi numerik dan perhitungan data.</td></tr>
-    <tr><td>Data Visualization</td><td>Matplotlib & Seaborn</td><td>Membuat visualisasi untuk analisis eksploratif.</td></tr>
-    <tr><td>Exploratory Data Analysis</td><td>Pandas</td><td>Mengeksplorasi karakteristik dan pola dalam dataset.</td></tr>
-    <tr><td>Feature Engineering</td><td>Pandas & NumPy</td><td>Membuat dan mentransformasikan fitur untuk kebutuhan model.</td></tr>
-    <tr><td>Machine Learning</td><td>Scikit-learn</td><td>Membangun dan mengevaluasi model Random Forest Regressor.</td></tr>
-    <tr><td>Model Serialization</td><td>Joblib</td><td>Menyimpan dan memuat model Machine Learning.</td></tr>
-    <tr><td>Dashboard</td><td>React.js, Express.js, dan Axios</td><td>Menampilkan visualisasi, indikator bisnis, dan hasil forecasting melalui aplikasi web.</td></tr>
-    <tr><td>Development Environment</td><td>Google Colab</td><td>Menjalankan notebook pengolahan data, analisis, dan pengembangan model.</td></tr>
-  </tbody>
-</table>
+| Tim | Komponen | Teknologi | Kegunaan |
+|---|---|---|---|
+| Fullstack | Frontend | React.js | Membangun antarmuka aplikasi web. |
+| Fullstack | Frontend | Vite | Menjalankan development server dan proses build. |
+| Fullstack | Frontend | Tailwind CSS | Mengatur styling dan tata letak antarmuka. |
+| Fullstack | Backend | Node.js | Menjalankan lingkungan backend JavaScript. |
+| Fullstack | Backend | Express.js | Membangun REST API untuk komunikasi frontend dan backend. |
+| Fullstack | Backend | Axios | Menghubungkan frontend dengan backend melalui HTTP request. |
+| Fullstack | Database | MySQL | Menyimpan data pengguna, bahan baku, dan riwayat pergerakan stok. |
+| Fullstack | Version Control | Git & GitHub | Mengelola versi kode dan kolaborasi pengembangan. |
+| Generative AI | Programming | Python | Mengembangkan layanan dan model AI. |
+| Generative AI | Framework | FastAPI | Menyediakan REST API untuk layanan AI. |
+| Generative AI | Forecasting | SARIMA | Memprediksi penjualan berdasarkan data historis. |
+| Generative AI | Embedding | Embedding Model | Mengubah teks menjadi representasi vektor. |
+| Generative AI | Vector Storage | Vector Database | Menyimpan embedding untuk pencarian informasi. |
+| Generative AI | Language Model | Large Language Model (LLM) | Menghasilkan jawaban chatbot berdasarkan konteks. |
+| Generative AI | Architecture | Retrieval-Augmented Generation (RAG) | Mengambil informasi sebagai konteks jawaban chatbot. |
+| Data Science | Programming | Python | Bahasa pemrograman untuk pengolahan dan analisis data. |
+| Data Science | Data Wrangling | Pandas | Membersihkan, mengolah, dan memanipulasi dataset. |
+| Data Science | Data Processing | NumPy | Mendukung operasi numerik dan perhitungan data. |
+| Data Science | Data Visualization | Matplotlib & Seaborn | Membuat visualisasi untuk analisis eksploratif. |
+| Data Science | Exploratory Data Analysis | Pandas | Mengeksplorasi karakteristik dan pola dalam dataset. |
+| Data Science | Feature Engineering | Pandas & NumPy | Membuat dan mentransformasikan fitur untuk kebutuhan model. |
+| Data Science | Machine Learning | Scikit-learn | Membangun dan mengevaluasi model Random Forest Regressor. |
+| Data Science | Model Serialization | Joblib | Menyimpan dan memuat model Machine Learning. |
+| Data Science | Dashboard | React.js, Express.js, dan Axios | Menampilkan visualisasi, indikator bisnis, dan hasil forecasting melalui aplikasi web. |
+| Data Science | Development Environment | Google Colab | Menjalankan notebook pengolahan data, analisis, dan pengembangan model. |
 
 ## Model Machine Learning
 
