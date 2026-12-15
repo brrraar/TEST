@@ -67,59 +67,70 @@ Link Drive Dataset: https://drive.google.com/drive/folders/1LhRJtECOqQUg1cuJSmK-
 ## Technology yang Digunakan
 ### 1. Fullstack
 
-| Komponen | Teknologi | Kegunaan |
-|---|---|---|
-| Frontend | React.js | Membangun antarmuka aplikasi web. |
-| Frontend | Vite | Menjalankan development server dan proses build. |
-| Frontend | Tailwind CSS | Mengatur styling dan tata letak antarmuka. |
-| Backend | Node.js | Menjalankan lingkungan backend JavaScript. |
-| Backend | Express.js | Membangun REST API untuk komunikasi frontend dan backend. |
-| Backend | Axios | Menghubungkan frontend dengan backend melalui HTTP request. |
-| Database | MySQL | Menyimpan data pengguna, bahan baku, dan riwayat pergerakan stok. |
-| Version Control | Git & GitHub | Mengelola versi kode dan kolaborasi pengembangan. |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="20%">Komponen</th>
+      <th width="25%">Teknologi</th>
+      <th width="55%">Kegunaan</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Frontend</td><td>React.js</td><td>Membangun antarmuka aplikasi web.</td></tr>
+    <tr><td>Frontend</td><td>Vite</td><td>Menjalankan development server dan proses build.</td></tr>
+    <tr><td>Frontend</td><td>Tailwind CSS</td><td>Mengatur styling dan tata letak antarmuka.</td></tr>
+    <tr><td>Backend</td><td>Node.js</td><td>Menjalankan lingkungan backend JavaScript.</td></tr>
+    <tr><td>Backend</td><td>Express.js</td><td>Membangun REST API untuk komunikasi frontend dan backend.</td></tr>
+    <tr><td>Backend</td><td>Axios</td><td>Menghubungkan frontend dengan backend melalui HTTP request.</td></tr>
+    <tr><td>Database</td><td>MySQL</td><td>Menyimpan data pengguna, bahan baku, dan riwayat pergerakan stok.</td></tr>
+    <tr><td>Version Control</td><td>Git & GitHub</td><td>Mengelola versi kode dan kolaborasi pengembangan.</td></tr>
+  </tbody>
+</table>
 
 ### 2. Generative AI
 
-| Komponen | Teknologi | Kegunaan |
-|---|---|---|
-| Programming | Python | Mengembangkan layanan dan model AI. |
-| Framework | FastAPI | Menyediakan REST API untuk layanan AI. |
-| Forecasting | SARIMA | Memprediksi penjualan berdasarkan data historis. |
-| Embedding | Embedding Model | Mengubah teks menjadi representasi vektor. |
-| Vector Storage | Vector Database | Menyimpan embedding untuk pencarian informasi. |
-| Language Model | Large Language Model (LLM) | Menghasilkan jawaban chatbot berdasarkan konteks. |
-| Architecture | Retrieval-Augmented Generation (RAG) | Mengambil informasi sebagai konteks jawaban chatbot. |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="20%">Komponen</th>
+      <th width="25%">Teknologi</th>
+      <th width="55%">Kegunaan</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Programming</td><td>Python</td><td>Mengembangkan layanan dan model AI.</td></tr>
+    <tr><td>Framework</td><td>FastAPI</td><td>Menyediakan REST API untuk layanan AI.</td></tr>
+    <tr><td>Forecasting</td><td>SARIMA</td><td>Memprediksi penjualan berdasarkan data historis.</td></tr>
+    <tr><td>Embedding</td><td>Embedding Model</td><td>Mengubah teks menjadi representasi vektor.</td></tr>
+    <tr><td>Vector Storage</td><td>Vector Database</td><td>Menyimpan embedding untuk pencarian informasi.</td></tr>
+    <tr><td>Language Model</td><td>Large Language Model (LLM)</td><td>Menghasilkan jawaban chatbot berdasarkan konteks.</td></tr>
+    <tr><td>Architecture</td><td>Retrieval-Augmented Generation (RAG)</td><td>Mengambil informasi sebagai konteks jawaban chatbot.</td></tr>
+  </tbody>
+</table>
 
 ### 3. Data Science
 
-| Komponen | Teknologi | Kegunaan |
-|---|---|---|
-| Programming | Python | Bahasa pemrograman untuk pengolahan dan analisis data. |
-| Data Wrangling | Pandas | Membersihkan, mengolah, dan memanipulasi dataset. |
-| Data Processing | NumPy | Mendukung operasi numerik dan perhitungan data. |
-| Data Visualization | Matplotlib & Seaborn | Membuat visualisasi untuk analisis eksploratif. |
-| Exploratory Data Analysis | Pandas | Mengeksplorasi karakteristik dan pola dalam dataset. |
-| Feature Engineering | Pandas & NumPy | Membuat dan mentransformasikan fitur untuk kebutuhan model. |
-| Machine Learning | Scikit-learn | Membangun dan mengevaluasi model Random Forest Regressor. |
-| Model Serialization | Joblib | Menyimpan dan memuat model Machine Learning. |
-| Dashboard | React.js, Express.js, dan Axios | Menampilkan visualisasi, indikator bisnis, dan hasil forecasting melalui aplikasi web. |
-| Development Environment | Google Colab | Menjalankan notebook pengolahan data, analisis, dan pengembangan model. |
-### 3. Data Science
-
-- **Data Processing & Visualization**
-  - Python – Bahasa pemrograman untuk pengolahan dan analisis data.
-  - Pandas – Membersihkan dan memanipulasi dataset.
-  - NumPy – Mendukung operasi numerik.
-  - Matplotlib & Seaborn – Membuat visualisasi data.
-
-- **Machine Learning**
-  - Scikit-learn – Membangun dan mengevaluasi model Random Forest Regressor.
-  - Joblib – Menyimpan dan memuat model Machine Learning.
-
-- **Dashboard & Development**
-  - Streamlit – Membangun dashboard interaktif.
-  - Google Colab – Menjalankan notebook pengolahan data dan pengembangan model.
-
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="20%">Komponen</th>
+      <th width="25%">Teknologi</th>
+      <th width="55%">Kegunaan</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Programming</td><td>Python</td><td>Bahasa pemrograman untuk pengolahan dan analisis data.</td></tr>
+    <tr><td>Data Wrangling</td><td>Pandas</td><td>Membersihkan, mengolah, dan memanipulasi dataset.</td></tr>
+    <tr><td>Data Processing</td><td>NumPy</td><td>Mendukung operasi numerik dan perhitungan data.</td></tr>
+    <tr><td>Data Visualization</td><td>Matplotlib & Seaborn</td><td>Membuat visualisasi untuk analisis eksploratif.</td></tr>
+    <tr><td>Exploratory Data Analysis</td><td>Pandas</td><td>Mengeksplorasi karakteristik dan pola dalam dataset.</td></tr>
+    <tr><td>Feature Engineering</td><td>Pandas & NumPy</td><td>Membuat dan mentransformasikan fitur untuk kebutuhan model.</td></tr>
+    <tr><td>Machine Learning</td><td>Scikit-learn</td><td>Membangun dan mengevaluasi model Random Forest Regressor.</td></tr>
+    <tr><td>Model Serialization</td><td>Joblib</td><td>Menyimpan dan memuat model Machine Learning.</td></tr>
+    <tr><td>Dashboard</td><td>React.js, Express.js, dan Axios</td><td>Menampilkan visualisasi, indikator bisnis, dan hasil forecasting melalui aplikasi web.</td></tr>
+    <tr><td>Development Environment</td><td>Google Colab</td><td>Menjalankan notebook pengolahan data, analisis, dan pengembangan model.</td></tr>
+  </tbody>
+</table>
 ## Model Machine Learning
 
 **Forecasting Jumlah Penjualan Produk 14 Hari Kedepan (SARIMA)**
