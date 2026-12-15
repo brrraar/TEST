@@ -63,37 +63,47 @@ Link Drive Dataset: https://drive.google.com/drive/folders/1LhRJtECOqQUg1cuJSmK-
 - **Analisis Data Penjualan:** Mengolah data transaksi untuk mengidentifikasi pola penjualan, performa produk, dan informasi yang relevan bagi bisnis.
 - **Forecasting Penjualan (Random Forest):** Memprediksi jumlah penjualan setiap produk untuk periode November 2026 hingga Januari 2027 menggunakan Random Forest Regressor.
 - **Analisis dan Rekomendasi Kebutuhan Stok:** Menghasilkan informasi dan rekomendasi kebutuhan bahan baku berdasarkan hasil analisis data penjualan.
-
-## Teknologi yang Digunakan
+- 
+## Technology yang Digunakan
 ### 1. Fullstack
 
-- **Frontend**
-  - React.js – Membangun antarmuka aplikasi web.
-  - Vite – Menjalankan development server dan proses build.
-  - Tailwind CSS – Mengatur styling dan tata letak antarmuka.
-
-- **Backend**
-  - Node.js – Menjalankan lingkungan backend JavaScript.
-  - Express.js – Membangun REST API.
-  - Axios – Menghubungkan frontend dengan backend melalui HTTP request.
-  - MySQL – Menyimpan data aplikasi.
-
-- **Version Control**
-  - Git & GitHub – Mengelola versi kode dan kolaborasi pengembangan.
+| Komponen | Teknologi | Kegunaan |
+|---|---|---|
+| Frontend | React.js | Membangun antarmuka aplikasi web. |
+| Frontend | Vite | Menjalankan development server dan proses build. |
+| Frontend | Tailwind CSS | Mengatur styling dan tata letak antarmuka. |
+| Backend | Node.js | Menjalankan lingkungan backend JavaScript. |
+| Backend | Express.js | Membangun REST API untuk komunikasi frontend dan backend. |
+| Backend | Axios | Menghubungkan frontend dengan backend melalui HTTP request. |
+| Database | MySQL | Menyimpan data pengguna, bahan baku, dan riwayat pergerakan stok. |
+| Version Control | Git & GitHub | Mengelola versi kode dan kolaborasi pengembangan. |
 
 ### 2. Generative AI
 
-- **Programming & Framework**
-  - Python – Bahasa pemrograman untuk pengembangan layanan AI.
-  - FastAPI – Menyediakan REST API untuk layanan AI.
+| Komponen | Teknologi | Kegunaan |
+|---|---|---|
+| Programming | Python | Mengembangkan layanan dan model AI. |
+| Framework | FastAPI | Menyediakan REST API untuk layanan AI. |
+| Forecasting | SARIMA | Memprediksi penjualan berdasarkan data historis. |
+| Embedding | Embedding Model | Mengubah teks menjadi representasi vektor. |
+| Vector Storage | Vector Database | Menyimpan embedding untuk pencarian informasi. |
+| Language Model | Large Language Model (LLM) | Menghasilkan jawaban chatbot berdasarkan konteks. |
+| Architecture | Retrieval-Augmented Generation (RAG) | Mengambil informasi sebagai konteks jawaban chatbot. |
 
-- **AI & Machine Learning**
-  - SARIMA – Memprediksi penjualan berdasarkan data historis.
-  - Embedding Model – Mengubah teks menjadi representasi vektor.
-  - Vector Database – Menyimpan embedding untuk pencarian informasi.
-  - Large Language Model (LLM) – Menghasilkan jawaban chatbot.
-  - Retrieval-Augmented Generation (RAG) – Mengambil informasi sebagai konteks jawaban chatbot.
+### 3. Data Science
 
+| Komponen | Teknologi | Kegunaan |
+|---|---|---|
+| Programming | Python | Bahasa pemrograman untuk pengolahan dan analisis data. |
+| Data Wrangling | Pandas | Membersihkan, mengolah, dan memanipulasi dataset. |
+| Data Processing | NumPy | Mendukung operasi numerik dan perhitungan data. |
+| Data Visualization | Matplotlib & Seaborn | Membuat visualisasi untuk analisis eksploratif. |
+| Exploratory Data Analysis | Pandas | Mengeksplorasi karakteristik dan pola dalam dataset. |
+| Feature Engineering | Pandas & NumPy | Membuat dan mentransformasikan fitur untuk kebutuhan model. |
+| Machine Learning | Scikit-learn | Membangun dan mengevaluasi model Random Forest Regressor. |
+| Model Serialization | Joblib | Menyimpan dan memuat model Machine Learning. |
+| Dashboard | React.js, Express.js, dan Axios | Menampilkan visualisasi, indikator bisnis, dan hasil forecasting melalui aplikasi web. |
+| Development Environment | Google Colab | Menjalankan notebook pengolahan data, analisis, dan pengembangan model. |
 ### 3. Data Science
 
 - **Data Processing & Visualization**
