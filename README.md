@@ -80,8 +80,6 @@ Link Drive Dataset: https://drive.google.com/drive/folders/1LhRJtECOqQUg1cuJSmK-
 
 ### Persiapan
 
-Gunakan Python 3.12.
-
     python -m venv .venv
     .venv\Scripts\activate          # Windows
     source .venv/bin/activate       # Mac/Linux
