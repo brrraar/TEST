@@ -1,9 +1,14 @@
 ## Penjelasan Umum
-Kane Dimsum Stock Management System merupakan aplikasi berbasis web yang dikembangkan untuk membantu proses pencatatan dan pemantauan stok bahan baku pada UMKM Kane Dimsum.
 
-Sebelumnya, pencatatan stok bahan baku masih dilakukan secara manual sehingga berisiko menimbulkan kesalahan pencatatan, ketidaksesuaian jumlah stok, serta keterlambatan mengetahui bahan baku yang mulai menipis. Kondisi tersebut dapat mengganggu kelancaran proses produksi.
+Kane Dimsum Stock Management System merupakan aplikasi berbasis web yang dikembangkan untuk mendukung pengelolaan persediaan bahan baku pada UMKM Kane Dimsum. Aplikasi ini menyediakan sarana pencatatan dan pemantauan stok secara digital sehingga informasi persediaan dapat dikelola dengan lebih terstruktur dan mudah diakses.
 
-Melalui aplikasi ini, proses pengelolaan stok bahan baku dilakukan secara digital. Aplikasi juga dilengkapi dengan fitur Generative AI dan Data Science untuk membantu pengguna memperoleh informasi usaha, menganalisis data penjualan, serta menghasilkan prediksi penjualan dan rekomendasi kebutuhan stok.
+Selain pengelolaan stok, aplikasi ini juga dilengkapi dengan teknologi Generative AI Chatbot dan Forecasting untuk mendukung pengelolaan informasi usaha, analisis data penjualan, forecasting penjualan, serta penyediaan rekomendasi kebutuhan stok bahan baku.
+
+### Permasalahan yang Dihadapi
+
+Proses pencatatan stok bahan baku di Kane Dimsum sebelumnya masih dilakukan secara manual menggunakan media kertas. Cara tersebut berisiko menimbulkan kesalahan pencatatan dan ketidaksesuaian antara jumlah stok fisik dengan catatan persediaan.
+
+Selain itu, pencatatan dan pemantauan stok yang belum terstruktur menyulitkan pengguna dalam mengetahui kondisi persediaan secara berkala, khususnya ketika terdapat bahan baku yang mulai menipis. Akibatnya, kebutuhan bahan baku berpotensi tidak terpenuhi tepat waktu dan dapat menghambat kelancaran proses produksi.
 
 ## Dataset
 Proyek ini menggunakan dataset penjualan Kane Dimsum yang diperoleh secara langsung dari pihak UMKM melalui hasil ekspor (export) sistem kasir atau Point of Sale (POS) yang digunakan dalam kegiatan operasional sehari-hari.
