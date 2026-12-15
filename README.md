@@ -131,6 +131,7 @@ Link Drive Dataset: https://drive.google.com/drive/folders/1LhRJtECOqQUg1cuJSmK-
     <tr><td>Development Environment</td><td>Google Colab</td><td>Menjalankan notebook pengolahan data, analisis, dan pengembangan model.</td></tr>
   </tbody>
 </table>
+
 ## Model Machine Learning
 
 **Forecasting Jumlah Penjualan Produk 14 Hari Kedepan (SARIMA)**
