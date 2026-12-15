@@ -70,7 +70,7 @@ Link Drive Dataset: https://drive.google.com/drive/folders/1LhRJtECOqQUg1cuJSmK-
 ### 2. Generative AI
 ### 3. Data Science
 
-### Model Machine Learning
+## Model Machine Learning
 
 **Forecasting Jumlah Penjualan Produk 14 Hari Kedepan (SARIMA)**
 - Download: https://drive.google.com/file/d/1XrVTnVoNjRQAuqKzlKTuDkxXu6d6fKRn/view?usp=sharing
