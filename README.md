@@ -64,11 +64,11 @@ Link Drive Dataset: https://drive.google.com/drive/folders/1LhRJtECOqQUg1cuJSmK-
 
 ### Data Science
 
-- **Dashboard Analisis Penjualan:** Menampilkan visualisasi dan indikator bisnis untuk membantu memahami kondisi penjualan Kane Dimsum.
+- **Dashboard Analisis Penjualan:** Menampilkan visualisasi dan indikator bisnis untuk membantu memahami kondisi bahan baku Kane Dimsum.
 - **Analisis Data Penjualan:** Mengolah data transaksi untuk mengidentifikasi pola penjualan, performa produk, dan informasi yang relevan bagi bisnis.
 - **Forecasting Penjualan (Random Forest):** Memprediksi jumlah penjualan setiap produk untuk periode November 2026 hingga Januari 2027 menggunakan Random Forest Regressor.
 - **Analisis dan Rekomendasi Kebutuhan Stok:** Menghasilkan informasi dan rekomendasi kebutuhan bahan baku berdasarkan hasil analisis data penjualan.
-- 
+  
 ## Technology yang Digunakan
 | Tim | Komponen | Teknologi | Kegunaan |
 |---|---|---|---|
